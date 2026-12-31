@@ -1,0 +1,29 @@
+
+### Add a health condition
+POST http://localhost:5000/api/history
+Content-Type: application/json
+
+{
+  "record_type": "condition",
+  "value": "Type 2 Diabetes",
+  "details": "Diagnosed previously"
+}
+
+### Retrieve health history
+GET http://localhost:5000/api/history
+
+
+### Update health history
+PUT http://localhost:5000/api/history/1
+Content-Type: application/json
+
+{
+  "record_type": "condition",
+  "value": "Type 2 Diabetes",
+  "details": "Updated patient-entered information"
+}
+
+
+###
+### Delete health history
+DELETE http://localhost:5000/api/history/1
