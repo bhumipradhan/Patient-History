@@ -61,6 +61,29 @@ db.exec(`
     source_reference TEXT,
     FOREIGN KEY (patient_id) REFERENCES patient(id)
   );
+
+  CREATE TABLE IF NOT EXISTS documents (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    filename TEXT NOT NULL UNIQUE,
+    file_path TEXT NOT NULL,
+    document_type TEXT,
+    document_date TEXT,
+    page_count INTEGER DEFAULT 0,
+    extraction_status TEXT DEFAULT 'pending',
+    extracted_at TEXT,
+    created_at TEXT DEFAULT CURRENT_TIMESTAMP
+  );
+
+  CREATE TABLE IF NOT EXISTS document_pages (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    document_id INTEGER NOT NULL,
+    page_number INTEGER NOT NULL,
+    extracted_text TEXT NOT NULL,
+    FOREIGN KEY (document_id) REFERENCES documents(id)
+      ON DELETE CASCADE,
+    UNIQUE(document_id, page_number)
+  );
+
 `);
 
 // Enable foreign key enforcement
