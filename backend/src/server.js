@@ -11,6 +11,8 @@ const PORT = 5000;
 app.use(cors());
 app.use(express.json());
 app.use("/api/history", historyRoutes);
+app.use("/api/ask", require("./routes/ask"));
+app.get("/api/medicines", (req, res) => res.json(require("../data/medicine.json")));
 
 // Home route
 app.get("/", (req, res) => {

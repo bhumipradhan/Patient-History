@@ -1,0 +1,13 @@
+[
+  { "name": "Metformin", "status": "current", "dose": "1000 mg", "when": "Twice daily, with meals",
+    "sources": ["05_visit_note_2026-05-12.pdf", "10_visit_note_2026-11-10.pdf"],
+    "note": "The 19 July discharge summary says 500 mg, as told by the patient and not checked against records." },
+  { "name": "Losartan", "status": "current", "dose": "50 mg", "when": "Once daily, morning",
+    "sources": ["05_visit_note_2026-05-12.pdf", "10_visit_note_2026-11-10.pdf"] },
+  { "name": "Atorvastatin", "status": "current", "dose": "20 mg", "when": "Once daily, at night",
+    "sources": ["10_visit_note_2026-11-10.pdf"], "note": "Increased from 10 mg." },
+  { "name": "Amlodipine", "status": "stopped", "dose": "5 mg", "when": "Do not take",
+    "sources": ["05_visit_note_2026-05-12.pdf"], "note": "Stopped because it likely caused ankle swelling." },
+  { "name": "Azithromycin", "status": "finished", "dose": "500 mg", "when": "Was once daily for 3 days",
+    "sources": ["07_discharge_summary_2026-07-19.pdf"] }
+]
